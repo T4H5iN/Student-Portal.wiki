@@ -16,6 +16,7 @@ Show the basic screens of the project flow and how a player can get between each
 
 ### 4. User Interface
 [[Resources/images/User Interface/1.jpeg]]
+[[Resources/images/User Interface/MyLibRes.jpg]]
 
 ### 5. Usage
 Describe the mechanics or flows of the project. For example, what is the result of a user login, what is a legal checkout, and so on. Think about what events occur during each action, and what would be needed (such as rules, images or sounds).
