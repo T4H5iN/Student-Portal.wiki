@@ -15,7 +15,7 @@ Show the basic screens of the project flow and how a player can get between each
 (See the Notes at the end of this document.) For example, show the homepage screen, main menu, options, login, breaking-news, closing credits, etc.
 
 ### 4. User Interface
-For any of the screens you have noted, describe the details. Note visual changes and sounds that would be played.
+[[Resources/images/1.jpeg]]
 
 ### 5. Usage
 Describe the mechanics or flows of the project. For example, what is the result of a user login, what is a legal checkout, and so on. Think about what events occur during each action, and what would be needed (such as rules, images or sounds).
