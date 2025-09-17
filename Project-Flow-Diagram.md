@@ -1,5 +1,8 @@
 ### 1. Team and Title Details
-Note who is in your team and the title of the game.
+Team Member Name:
+1.Md.Shairzil Mia(2254901059)
+2.Md.Tahisin Islam(2254901059)
+3Md.Akib Mahmud Pious(2254901021)
 
 ### 2. Overview of the project.
 A very short description of the story (a few sentences), target platform, visual style and audio style.
