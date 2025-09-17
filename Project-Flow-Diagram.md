@@ -11,11 +11,20 @@ Team Member Name:
 A very short description of the story (a few sentences), target platform, visual style and audio style.
 
 ### 3. Project flow screens and flow.
-Show the basic screens of the project flow and how a player can get between each.
-(See the Notes at the end of this document.) For example, show the homepage screen, main menu, options, login, breaking-news, closing credits, etc.
+
+[[/Resources/images/User Interface/project_flow.jpg]]
 
 ### 4. User Interface
 [[Resources/images/User Interface/1.jpeg]]
+
+Admin Approval
+
+[[/Resources/images/User Interface/admin_approval.jpg]]
+
+Campus Maintenance Request
+
+[[/Resources/images/User Interface/create_request.jpg]]
+[[/Resources/images/User Interface/my_request.jpg]]
 
 ### 5. Usage
 Describe the mechanics or flows of the project. For example, what is the result of a user login, what is a legal checkout, and so on. Think about what events occur during each action, and what would be needed (such as rules, images or sounds).
