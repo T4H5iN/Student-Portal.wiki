@@ -38,7 +38,8 @@ The portal uses minimal system sounds (such as gentle notification tones for rem
 [[Resources/images/User Interface/project_flow.jpg]]
 
 ### 4. User Interface
-[[Resources/images/User Interface/1.jpeg]]
+[[Resources/images/User Interface/Bill and Payment.jpeg]]
+
 [[Resources/images/User Interface/MyLibRes.jpg]]
 
 Admin Approval
