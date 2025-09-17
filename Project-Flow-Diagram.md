@@ -1,11 +1,11 @@
 ### 1. Team and Title Details
 Team Member Name:
-1. Md.Shairzil Mia(2254901059)
-2. Md.Tahsin Islam(2254901059)
-3. Md.Akib Mahmud Pious(2254901021)
-4. Md.Rasheduzzaman Imran(2254901113)
-5. Md.Fardin Islam(2254901087)
-6. Md.Azmain Faik(2254901081)
+1. Akib Mahmud Pious(2254901021)
+2. Md.Tahsin Islam(2254901057)
+3. Md.Shairzil Mia(2254901059)
+4. Azmain Faik(2254901081)
+5. Md.Fardin Islam(2254901083)
+6. Md.Rasheduzzaman Imran(2254901113)
 
 ### 2. Overview of the project.
 A very short description of the story (a few sentences), target platform, visual style and audio style.
