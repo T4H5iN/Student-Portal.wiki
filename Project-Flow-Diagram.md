@@ -39,6 +39,7 @@ The portal uses minimal system sounds (such as gentle notification tones for rem
 
 ### 4. User Interface
 [[Resources/images/User Interface/Bill and Payment.jpeg]]
+[[Resources/images/User Interface/Course Evaluation.jpeg]]
 
 [[Resources/images/User Interface/MyLibRes.jpg]]
 
