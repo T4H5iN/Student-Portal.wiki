@@ -49,7 +49,8 @@ The portal uses minimal system sounds (such as gentle notification tones for rem
 <img src="Resources/images/User Interface/my_request.jpg" width="500"/>
 
 
-
+[[Resources/images/User Interface/Bill and Payment.jpeg]] 
+[[Resources/images/User Interface/Course Evaluation.jpeg]]
 
 [[Resources/images/User Interface/MyLibRes.jpg]]
 
