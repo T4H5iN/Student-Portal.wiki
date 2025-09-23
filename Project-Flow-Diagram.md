@@ -35,7 +35,20 @@ The portal uses minimal system sounds (such as gentle notification tones for rem
 
 ### 3. Project flow screens and flow.
 
+<img src="Resources/images/User Interface/project_flow.jpg" width="500"/>
+
 ### 4. User Interface
+
+**Admin Approval**
+
+<img src="Resources/images/User Interface/admin_approval.jpg" width="500"/>
+
+**Campus Maintenance Request**
+
+<img src="Resources/images/User Interface/create_request.jpg" width="500"/>
+<img src="Resources/images/User Interface/my_request.jpg" width="500"/>
+
+
 [[Resources/images/User Interface/Bill and Payment.jpeg]]
 [[Resources/images/User Interface/Course Evaluation.jpeg]]
 
