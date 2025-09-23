@@ -56,7 +56,90 @@ The portal uses minimal system sounds (such as gentle notification tones for rem
 
 ### 5. Usage
 
-Describe the mechanics or flows of the project. For example, what is the result of a user login, what is a legal checkout, and so on. Think about what events occur during each action, and what would be needed (such as rules, images or sounds).
+# Project Mechanics and Flows
+
+---
+
+## My Library Resources
+
+### 1. User Login / Access
+- **Action**: Student logs in with their account.  
+- **System**: Verifies credentials and fetches student profile.  
+- **Result**: Grants access to “My Library Resources” dashboard.  
+- **Feedback**:  
+  - Success → Welcome screen  
+  - Failure → Error message (“Invalid ID or password”)  
+
+### 2. View Borrowed Books
+- **Action**: Student clicks on **My Library Resources**.  
+- **System**: Retrieves a list of borrowed books from the database.  
+- **Result**: Displays books with details:  
+  - Title  
+  - Author  
+  - Issue date  
+  - Return deadline  
+- **Feedback**:  
+  - If books exist → Show list  
+  - If no books → Show “No borrowed books”  
+  - If error → Show error message + retry option  
+
+### 3. Due Date & Overdue Highlight
+- **Action**: System checks book return dates.  
+- **System**:  
+  - Marks overdue books in **red**  
+  - Shows “due soon” notification for items close to deadline  
+- **Result**: Student is visually alerted to avoid fines.  
+- **Feedback**: Optional email/SMS reminders  
+
+### 4. Legal Checkout / Return
+- **Action**: Student returns a book at the library counter.  
+- **System**: Updates record → Removes book from borrowed list.  
+- **Result**: Dashboard updates instantly.  
+- **Rule**: If overdue, late fee is calculated.  
+- **Feedback**:  
+  - Success → “Book returned successfully”  
+  - Overdue → “Late fee applied”  
+
+---
+
+## Lost and Found Board
+
+### 1. Access Board
+- **Action**: Student opens **Lost and Found Board**.  
+- **System**: Loads all posted items (lost + found).  
+- **Result**: List is displayed with filters (by date, type).  
+- **Feedback**: Error message if records fail to load.  
+
+### 2. Post Lost Item
+- **Action**: Student clicks **Report Lost Item**, fills in:  
+  - Item name  
+  - Description  
+  - Location  
+  - Date  
+  - Contact info (optional)  
+- **System**: Validates required fields.  
+- **Result**: Saves entry in database and posts it to board.  
+- **Feedback**:  
+  - Success → “Item posted successfully”  
+  - Failure → “Please fill all required fields” or “Failed to save, try again”  
+
+### 3. Post Found Item
+- **Action**: Student clicks **Report Found Item**, enters details.  
+- **System**: Validates input.  
+- **Result**: Posts item under “Found” category.  
+- **Rule**: May require admin approval to prevent misuse.  
+
+### 4. Browse & Claim
+- **Action**: Students search or filter items.  
+- **System**: Returns matching results.  
+- **Result**: Student identifies possible match.  
+- **Rule**: Claiming may require verification (e.g., ID card, description match).  
+- **Feedback**:  
+  - Success → “Item claim submitted”  
+  - Failure → “Claim could not be verified”  
+
+---
+
 
 ### 6. Assets:
 
