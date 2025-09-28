@@ -7,6 +7,6 @@
 
 ## Decisions
 
-* Coding Standard and Documentation tool (JSDoc) have been selected.
-* Student Portal is initially decided as our project name.
-* The next meeting agenda will be given by **PM**.
+* Coding Standard and Documentation tool `JSDoc` have been selected.
+* `Student Portal` is initially decided as our project name.
+* The next meeting agenda will be given by `PM`.
