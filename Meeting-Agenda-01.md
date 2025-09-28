@@ -3,7 +3,7 @@
 
 ## Meeting Chair and Note Taker
 
-`Md Tahsinul Islam` `MD. Rasheduzzaman Imran `
+`Md Tahsinul Islam` `MD. Rasheduzzaman Imran`
 
 ## Information Updates/Reminders
 
