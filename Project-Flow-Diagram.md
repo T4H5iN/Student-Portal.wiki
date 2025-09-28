@@ -1,49 +1,31 @@
-### 1. Team and Title Details
+#  1. Team and Title Details
 
-Team Member Name:
+**Project Title:** Student Portal
 
-1. Akib Mahmud Pious(2254901021)
-2. Md.Tahsin Islam(2254901057)
-3. Md.Shairzil Mia(2254901059)
-4. Azmain Faik(2254901081)
-5. Md.Fardin Islam(2254901083)
-6. Md.Rasheduzzaman Imran(2254901113)
+**Team Member Name:**
 
-### 2. Overview of the project.
+1. Akib Mahmud Pious (2254901021)
+2. Md. Tahsinul Islam (2254901057)
+3. Md. Shairzil Mia (2254901059)
+4. Azmain Faik (2254901081)
+5. Md. Fardin Islam (2254901087)
+6. Md. Rasheduzzaman Imran (2254901113)
 
-**Story:** 
+# 2. Overview of the project.
 
-Students often face difficulties in managing the academic resources and tracking their progress. This portal simplifies the process by combining academic performance stats, schedules, bill payment system, campus life support and learning materials into a single, user-friendly application.
+Students often face difficulties in managing the academic resources and tracking their progress. This portal simplifies the process by combining academic performance stats, schedules, bill payment system, campus life support and learning materials into a single, user-friendly application. The application is designed for mobile platforms, ensuring accessibility for both Android and iOS. The app follows a clean, modern, and minimalistic UI design, with straightforward navigation, card-based layouts, and clear categorization for resources. Charts and graphs are used to visualize academic performance, while a calendar interface displays schedules and events. The portal uses minimal system sounds (such as gentle notification tones for reminders, deadlines, or successful downloads).
 
-
-
-**Target Platform:** 
-
-The application is designed for mobile platforms, ensuring accessibility for both Android and iOS.
-
-
-
-**Visual Style:** 
-
-The app follows a clean, modern, and minimalistic UI design, with straightforward navigation, card-based layouts, and clear categorization for resources. Charts and graphs are used to visualize academic performance, while a calendar interface displays schedules and events.
-
-
-
-**Audio Style:**
-
-The portal uses minimal system sounds (such as gentle notification tones for reminders, deadlines, or successful downloads).
-
-### 3. Project flow screens and flow.
+# 3. Project flow screens and flow.
 
 <img src="Resources/images/User Interface/project_flow.jpg" width="500"/>
 
-### 4. User Interface
+# 4. User Interface
 
-**Admin Approval**
+## Admin Approval
 
 <img src="Resources/images/User Interface/admin_approval.jpg" width="500"/>
 
-**Campus Maintenance Request**
+## Campus Maintenance Request
 
 <img src="Resources/images/User Interface/create_request.jpg" width="500"/>
 <img src="Resources/images/User Interface/my_request.jpg" width="500"/>
@@ -54,11 +36,7 @@ The portal uses minimal system sounds (such as gentle notification tones for rem
 
 [[Resources/images/User Interface/MyLibRes.jpg]]
 
-### 5. Usage
-
-# Project Mechanics and Flows
-
----
+# 5. Usage
 
 ## My Library Resources
 
@@ -100,8 +78,6 @@ The portal uses minimal system sounds (such as gentle notification tones for rem
   - Success → “Book returned successfully”  
   - Overdue → “Late fee applied”  
 
----
-
 ## Lost and Found Board
 
 ### 1. Access Board
@@ -138,10 +114,6 @@ The portal uses minimal system sounds (such as gentle notification tones for rem
   - Success → “Item claim submitted”  
   - Failure → “Claim could not be verified”  
 
----
+# 6. Assets:
 
-
-### 6. Assets:
-
-List what assets are needed. This includes images and sounds. There is no need for actual images, just a clear list of what is needed.
-
+User Interface and Project Flow Diagram images are needed for now.
