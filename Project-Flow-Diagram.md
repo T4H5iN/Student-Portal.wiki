@@ -11,11 +11,11 @@
 5. Md. Fardin Islam (2254901087)
 6. Md. Rasheduzzaman Imran (2254901113)
 
-# 2. Overview of the project.
+# 2. Overview of the project
 
 Students often face difficulties in managing the academic resources and tracking their progress. This portal simplifies the process by combining academic performance stats, schedules, bill payment system, campus life support and learning materials into a single, user-friendly application. The application is designed for mobile platforms, ensuring accessibility for both Android and iOS. The app follows a clean, modern, and minimalistic UI design, with straightforward navigation, card-based layouts, and clear categorization for resources. Charts and graphs are used to visualize academic performance, while a calendar interface displays schedules and events. The portal uses minimal system sounds (such as gentle notification tones for reminders, deadlines, or successful downloads).
 
-# 3. Project flow screens and flow.
+# 3. Project flow screens and flow
 
 <img src="Resources/images/User Interface/project_flow.jpg" width="500"/>
 
@@ -114,6 +114,6 @@ Students often face difficulties in managing the academic resources and tracking
   - Success → “Item claim submitted”  
   - Failure → “Claim could not be verified”  
 
-# 6. Assets:
+# 6. Assets
 
 User Interface and Project Flow Diagram images are needed for now.
