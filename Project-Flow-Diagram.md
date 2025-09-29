@@ -30,6 +30,13 @@ Students often face difficulties in managing the academic resources and tracking
 <img src="Resources/images/User Interface/create_request.jpg" width="500"/>
 <img src="Resources/images/User Interface/my_request.jpg" width="500"/>
 
+## Academic Dashboard
+
+<img src="Resources/images/User Interface/Academic Dashboard.jpg" width="500"/>
+
+## Student Profile
+
+<img src="Resources/images/User Interface/Student profile.jpg" width="500"/>
 
 [[Resources/images/User Interface/Bill and Payment.jpeg]] 
 [[Resources/images/User Interface/Course Evaluation.jpeg]]
