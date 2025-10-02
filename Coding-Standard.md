@@ -93,7 +93,7 @@ const greeting = 'Hello, ' + userName + '!';
 
 ## Folder Structure
 
-```shell
+```text
 student-portal/
 │
 ├── App.js                # Main app starter
