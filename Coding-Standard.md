@@ -91,6 +91,45 @@ const greeting = 'Hello, ' + userName + '!';
 
 * **Folders:** `lowercase` or `kebab-case` (e.g., `components`, `user-profile`)
 
+## Styling Standards
+
+### Stylesheet Usage
+
+* Always use StyleSheet.create()
+
+```js
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#fff',
+  },
+});
+```
+
+* Never use plain objects
+
+```js
+const styles = {
+  container: {
+    flex: 1,
+  },
+};
+```
+
+### Inline Styles
+
+* Use inline styles only for dynamic values
+
+```js
+<View style={[styles.box, { width: dynamicWidth }]} />
+```
+
+* Dont Use inline styles for static values
+
+```js
+<View style={{ padding: 16, backgroundColor: '#fff' }} />
+```
+
 ## Folder Structure
 
 ```text
