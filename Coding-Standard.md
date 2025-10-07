@@ -1,5 +1,9 @@
 # React Native Coding Standard
 
+## Author
+
+`Md Tahsinul Islam (TI)` `MD. Rasheduzzaman Imran (RI)` `Akib Mahmud Pious (PM)`
+
 ## General Principles
 
 * Write clean, readable, and maintainable code
