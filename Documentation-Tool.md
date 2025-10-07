@@ -64,7 +64,7 @@ npm i -D jsdoc
 * `i` – Short for `install`. It tells npm to install a package.
 * `-D` – Short for `--save-dev`. It indicates that the package is a development dependency.
   * Development dependencies are tools needed only during development (like JSDoc, linters, testing frameworks) and are **not required in production**.
-  * They are stored under `"devDependencies"` in `package.json`.
+  * They are stored under `devDependencies` in `package.json`.
 
 ### Step 2: Configure JSDoc
 
