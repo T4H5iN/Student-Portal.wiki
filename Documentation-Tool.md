@@ -1,6 +1,6 @@
 # JSDoc Documentation
 
-![JSDoc Logo](Resources/images/Code Documentation Tool/JSDoc_Logo.jpg)
+![JSDoc Logo](Resources/images/DocTool/JSDoc_Logo.jpg)
 
 ## 1. Introduction
 
@@ -41,7 +41,7 @@ function Book(title, author) {
 }
 ```
 
-![Example Output](Resources/images/Code Documentation Tool/JSDoc_example.jpg)
+![Example Output](Resources/images/DocTool/JSDoc_example.jpg)
 
 ## 3. Installation
 
