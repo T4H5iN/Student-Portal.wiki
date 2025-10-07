@@ -1,6 +1,6 @@
 # JSDoc Documentation
 
-![JSDoc Logo](Resources/images/Essentials/JSDoc_Logo.jpg)
+![JSDoc Logo](Resources/images/Code Documentation Tool/JSDoc_Logo.jpg)
 
 ## 1. Introduction
 
@@ -27,3 +27,61 @@ It supports:
 * Classes and inheritance
 * Modules and namespaces
 * Custom types using `@typedef`
+
+Example:
+
+```JavaScript
+/**
+ * Represents a book.
+ * @constructor
+ * @param {string} title - The title of the book.
+ * @param {string} author - The author of the book.
+ */
+function Book(title, author) {
+}
+```
+
+![Example Output](Resources/images/Code Documentation Tool/JSDoc_example.jpg)
+
+## 3. Installation
+
+### Step 1: Initialize Project and Install JSDoc
+
+First, initialize a Node.js project and install JSDoc as a development dependency:
+
+```bash
+npm init -y
+npm i -D jsdoc
+```
+
+#### Key Points
+
+* `npm` – Node Package Manager, used to install and manage JavaScript packages.
+* `i` – Short for `install`. It tells npm to install a package.
+* `-D` – Short for `--save-dev`. It indicates that the package is a development dependency.
+  * Development dependencies are tools needed only during development (like JSDoc, linters, testing frameworks) and are **not required in production**.
+  * They are stored under `"devDependencies"` in `package.json`.
+
+### Step 2: Configure JSDoc
+
+Create a `jsdoc.json` configuration file in the project root. This file defines which files to include, plugins to use, template options, and the destination folder for the generated documentation.
+Example `jsdoc.json`:
+
+```JSON
+{
+    "source": {
+        "include": ["src"],
+        "includePattern": ".js$",
+        "excludePattern": "(node_modules/|docs)"
+    },
+    "plugins": ["plugins/markdown"],
+    "templates": {
+        "cleverLinks": true,
+        "monospaceLinks": true
+    },
+    "opts": {
+        "recurse": true,
+        "destination": "./docs/"
+    }
+}
+```
