@@ -1,6 +1,6 @@
 ## JSDoc Documentation
 
-<img src="Resources/images/Essentials/jsdoc.png"/>
+<img src="Resources/images/Essentials/jsdoc.png" width="300"/>
 
 ### 1. Introduction
 
