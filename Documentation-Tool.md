@@ -1,6 +1,6 @@
 # JSDoc Documentation
 
-![JSDoc Logo](Resources/images/Essentials/jsdoc.png){width=300}
+![JSDoc Logo](Resources/images/Essentials/JSDoc_Logo.jpg)
 
 ## 1. Introduction
 
