@@ -7,7 +7,6 @@
 ## General Principles
 
 * Write clean, readable, and maintainable code
-* Follow DRY (Don't Repeat Yourself) principle
 * Keep functions and components small and focused
 * Keep styles at the bottom of the component file
 * Group related styles together
