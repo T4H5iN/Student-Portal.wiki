@@ -41,6 +41,8 @@ Students often face difficulties in managing the academic resources and tracking
 [[Resources/images/User Interface/Bill and Payment.jpeg]] 
 [[Resources/images/User Interface/Course Evaluation.jpeg]]
 
+## My Library Resources
+
 [[Resources/images/User Interface/MyLibRes.jpg]]
 
 # 5. Usage  
@@ -117,15 +119,17 @@ Students often face difficulties in managing the academic resources and tracking
 ## My Library Resources
 
 ### 1. User Login / Access
+
 - **Action**: Student logs in with their account.  
 - **System**: Verifies credentials and fetches student profile.  
-- **Result**: Grants access to “My Library Resources” dashboard.  
+- **Result**: Grants access to `My Library Resources` dashboard.  
 - **Feedback**:  
   - Success → Welcome screen  
   - Failure → Error message (“Invalid ID or password”)  
 
 ### 2. View Borrowed Books
-- **Action**: Student clicks on **My Library Resources**.  
+
+- **Action**: Student clicks on `My Library Resources`.  
 - **System**: Retrieves a list of borrowed books from the database.  
 - **Result**: Displays books with details:  
   - Title  
@@ -138,6 +142,7 @@ Students often face difficulties in managing the academic resources and tracking
   - If error → Show error message + retry option  
 
 ### 3. Due Date & Overdue Highlight
+
 - **Action**: System checks book return dates.  
 - **System**:  
   - Marks overdue books in **red**  
@@ -146,6 +151,7 @@ Students often face difficulties in managing the academic resources and tracking
 - **Feedback**: Optional email/SMS reminders  
 
 ### 4. Legal Checkout / Return
+
 - **Action**: Student returns a book at the library counter.  
 - **System**: Updates record → Removes book from borrowed list.  
 - **Result**: Dashboard updates instantly.  
@@ -157,13 +163,15 @@ Students often face difficulties in managing the academic resources and tracking
 ## Lost and Found Board
 
 ### 1. Access Board
+
 - **Action**: Student opens **Lost and Found Board**.  
 - **System**: Loads all posted items (lost + found).  
 - **Result**: List is displayed with filters (by date, type).  
 - **Feedback**: Error message if records fail to load.  
 
 ### 2. Post Lost Item
-- **Action**: Student clicks **Report Lost Item**, fills in:  
+
+- **Action**: Student clicks `Report Lost Item`, fills in:  
   - Item name  
   - Description  
   - Location  
@@ -176,12 +184,14 @@ Students often face difficulties in managing the academic resources and tracking
   - Failure → “Please fill all required fields” or “Failed to save, try again”  
 
 ### 3. Post Found Item
+
 - **Action**: Student clicks **Report Found Item**, enters details.  
 - **System**: Validates input.  
 - **Result**: Posts item under “Found” category.  
 - **Rule**: May require admin approval to prevent misuse.  
 
 ### 4. Browse & Claim
+
 - **Action**: Students search or filter items.  
 - **System**: Returns matching results.  
 - **Result**: Student identifies possible match.  
