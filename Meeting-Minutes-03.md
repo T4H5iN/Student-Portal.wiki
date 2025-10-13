@@ -15,8 +15,8 @@
 
 | Action               | Members           | Deadline    |
 |----------------------|------------------|-------------|
-| Architectural Design Pattern   | AF       | 15/10/2025  |
+| Architectural Design Pattern   | AF, TI       | 15/10/2025  |
 | Testing Tool      | MF, SM       | 15/10/2025  |
-| Use Case Diagram      | PM, RI       | 07/11/2025  |
-| Database Schema      | TI       | 07/11/2025  |
+| Use Case Diagram      | PM, RI, AF       | 07/11/2025  |
+| Database Schema      | TI, MF, SM       | 07/11/2025  |
 | UI Design      | TI, RI, PM, MF, AF, SM       | 07/11/2025  |
