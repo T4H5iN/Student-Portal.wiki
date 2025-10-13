@@ -11,7 +11,7 @@
 * User Story and SRS was completed for our Project.
 * `TI` will give meeting agenda 04.
 
-## Actons
+## Actions
 
 | Action               | Members           | Deadline    |
 |----------------------|------------------|-------------|
