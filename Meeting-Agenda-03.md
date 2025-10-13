@@ -21,9 +21,9 @@
 ## General Items
 
 * Update Trello board with finalized tasks related to the topics discussed.
-* Allocate one team members to research on Architectural Design Pattern. They should come up with suitable design pattern for our project.
+* Allocate two team members to research on Architectural Design Pattern. They should come up with suitable design pattern for our project.
 * Allocate two team members to research on Testing Tools. They should come up with suitable integration and unit testing tool for out project.
-* Allocate two team member to prepare the use case diagram.
-* Allocate one team member to prepare the Database Schema.
+* Allocate three team member to prepare the use case diagram. 
+* Allocate three team member to prepare the Database Schema.
 * All team member must design UI based on their user story following Neilsen's Heuristics.
 * Record all decisions in the GitHub wiki for project documentation.
