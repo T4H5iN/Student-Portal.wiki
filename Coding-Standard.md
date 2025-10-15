@@ -196,7 +196,9 @@ const greeting = 'Hello, ' + userName + '!';
 
 * **Folders:** `lowercase` or `kebab-case` (e.g., `components`, `user-profile`)
 
-* Function naming should be in `cameCase`.
+* Function naming should be in `camelCase`.
+
+* Class naming should be in `PascalCase`.
 
 ## Styling Standards
 
