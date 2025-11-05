@@ -85,7 +85,7 @@ Example `jsdoc.json`
     },
     "opts": {
         "recurse": true,
-        "destination": "./docs/"
+        "destination": "./docs/",
         "readme": "./README.md"
     }
 }
