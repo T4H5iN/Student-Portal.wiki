@@ -74,9 +74,10 @@ Example `jsdoc.json`
 ```JSON
 {
     "source": {
-        "include": ["src"],
+        "include": ["."],
         "includePattern": ".js$",
-        "excludePattern": "(node_modules/|docs)"
+        "exclude": ["node_modules", "docs"]
+
     },
     "plugins": ["plugins/markdown"],
     "templates": {
