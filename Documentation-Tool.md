@@ -92,13 +92,25 @@ Example `jsdoc.json`
 }
 ```
 
-* `include` - Specifies the folder(s) containing source files (`src`).
-* `includePattern` - Filters files with `.js` extension.
-* `excludePattern` - Excludes unwanted directories (`node_modules` and `docs`).
-* `plugins` - Enables Markdown support.
+* `source` – Defines where JSDoc should look for source code files and how to include or exclude them.
+  * `include` - Specifies the folder(s) containing source files (`src`).
+  * `includePattern` - Filters files with `.js` extension.
+  * `excludePattern` - Excludes unwanted directories (`node_modules` and `docs`).
+  * `exclude` - Lists directories or files to ignore when generating docs (`node_modules` and `docs`).
+* `plugins` - Adds functionality to JSDoc.
+  * `"plugins/markdown"` - Enables Markdown support.
 * `templates` - Configures link styles and monospace formatting.
-* `opts.destination` - Folder where HTML documentation will be generated.
-* `opts.recurse` - Ensures subdirectories are included automatically.
+  * `cleverLinks` - Converts references like `@see` or `{@link MyClass}` into clickable links without showing full URLs.
+  * `monospaceLinks` - Displays links in monospace font which makes code identifiers easier to read.
+  * `useLongnameInNav` - Displays full, descriptive names in the navigation bar.
+  * `showInheritedInNav` - Shows inherited members and methods of parent classes/interfaces in navigation.
+* `opts` - Contains output, formatting, and behavior options for how documentation is generated.
+  * `destination` - Folder where HTML documentation will be generated.
+  * `recurse` - Ensures subdirectories are included automatically.
+  * `readme` - Path to project’s main `README.md` which contents appear as the main page of the documentation.
+  * `encoding` - File character encoding (default: `"utf8"`). Change only if your files use another encoding.
+  * `template` - Path to the HTML template used to generate docs (default: `"templates/default"`).
+  * `tutorials` - Optional folder containing `tutorial .md` files that can be linked via `@tutorial`.
 
 ### Step 3: Prepare Source Files
 
