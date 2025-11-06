@@ -108,7 +108,7 @@ Example `jsdoc.json`
   * `destination` - Folder where HTML documentation will be generated.
   * `recurse` - Ensures subdirectories are included automatically.
   * `readme` - Path to project’s main `README.md` which contents appear as the main page of the documentation.
-  * `encoding` - File character encoding (default: `"utf8"`). Change only if your files use another encoding.
+  * `encoding` - File character encoding (default: `"utf8"`).
   * `template` - Path to the HTML template used to generate docs (default: `"templates/default"`).
   * `tutorials` - Optional folder containing `tutorial .md` files that can be linked via `@tutorial`.
 
