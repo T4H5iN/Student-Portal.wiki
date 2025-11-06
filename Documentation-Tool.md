@@ -319,3 +319,7 @@ Proper adherence to best practices ensures that your documentation is clear, up-
 * [JSDoc GitHub Repository](https://github.com/jsdoc/jsdoc)
 * [JSDoc npm Package](https://www.npmjs.com/package/jsdoc)
 * [Traversy Media, JSDoc Tutorial for Beginners, YouTube](https://youtu.be/YK-GurROGIg)
+* [Writing JSDoc for React Components](https://schof.co/writing-jsdoc-for-react-components/)
+* [A Guide to using JSDoc for React.js | Better Documentation in React](https://www.inkoop.io/blog/a-guide-to-js-docs-for-react-js/)
+* [How to Integrate JSDoc in React JS Application](https://medium.com/@sanchit0496/how-to-integrate-jsdoc-in-react-js-application-e16c97635e5c)
+* [Mastering JSDoc for React Native Projects](https://gilshaan.medium.com/mastering-jsdoc-for-react-native-projects-d9ec98ade765)
